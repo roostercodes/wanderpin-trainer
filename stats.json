@@ -1,27 +1,27 @@
 {
- "at": "2026-11-29T03:25:56.910442+00:00",
- "minutes": 41.2,
- "visits": 0,
- "photos": 0,
+ "at": "2026-11-29T04:52:22.321590+00:00",
+ "minutes": 85.3,
+ "visits": 1135,
+ "photos": 1578,
  "plates": 0,
  "heads": {
-  "scene": "88 groups, 50% right, 72% top-3 (line, bigger model)",
-  "pole": "88 groups, 40% right, 60% top-3 (line, bigger model)",
-  "sign": "88 groups, 25% right, 40% top-3 (line, tuned layers)",
-  "guardrail": "88 groups, 39% right, 56% top-3 (line, tuned layers)",
-  "lamp": "88 groups, 20% right, 32% top-3 (line, tuned layers)",
-  "bollard": "88 groups, 34% right, 50% top-3 (network)",
+  "scene": "88 groups, 50% right, 71% top-3 (line, bigger model)",
+  "pole": "88 groups, 41% right, 61% top-3 (line, bigger model)",
+  "sign": "88 groups, 25% right, 41% top-3 (line, tuned layers)",
+  "guardrail": "88 groups, 39% right, 55% top-3 (line, tuned layers)",
+  "lamp": "88 groups, 21% right, 32% top-3 (line, tuned layers)",
+  "bollard": "88 groups, 33% right, 51% top-3 (network)",
   "plate": "89 groups, 69% right, 80% top-3 (network)",
-  "area": "525 groups, 27% right, 45% top-3 (network, bigger model)",
+  "area": "526 groups, 25% right, 43% top-3 (network, bigger model)",
   "det_pole": "2 groups, 96% right, 100% top-3 (line)",
-  "det_sign": "2 groups, 99% right, 100% top-3 (line)",
+  "det_sign": "2 groups, 98% right, 100% top-3 (line)",
   "det_guardrail": "2 groups, 92% right, 100% top-3 (line)",
   "det_lamp": "2 groups, 99% right, 100% top-3 (line)",
-  "det_bollard": "2 groups, 99% right, 100% top-3 (line)",
-  "whole spot": "49% from the views, 59% with everything (7443 unseen spots)"
+  "det_bollard": "2 groups, 98% right, 100% top-3 (line)",
+  "whole spot": "50% from the views, 59% with everything (7446 unseen spots)"
  },
  "examples": {
-  "bollard": 51354,
+  "bollard": 51364,
   "det_bollard": 8000,
   "det_guardrail": 8000,
   "det_lamp": 8000,
@@ -34,65 +34,18 @@
   "scene": 70400,
   "sign": 69077
  },
- "with_pictures": 354206,
- "finetune": {
-  "gain": -0.0237,
-  "per": {
-   "bollard": [
-    0.321,
-    0.298
-   ],
-   "guardrail": [
-    0.269,
-    0.249
-   ],
-   "lamp": [
-    0.156,
-    0.136
-   ],
-   "plate": [
-    0.399,
-    0.292
-   ],
-   "pole": [
-    0.289,
-    0.269
-   ],
-   "scene": [
-    0.34,
-    0.35
-   ],
-   "sign": [
-    0.154,
-    0.155
-   ]
-  },
-  "n": 26597,
-  "sessions": 488,
-  "total_steps": 122000,
-  "published": false,
-  "minutes": 6.2,
-  "session": {
-   "n": 12000,
-   "steps": 250,
-   "epochs": 2,
-   "acc_first_look": 0.895,
-   "total_steps": 122000,
-   "sessions": 488,
-   "minutes": 6.1
-  }
- },
+ "with_pictures": 354208,
  "ft_session": {
   "n": 12000,
   "steps": 250,
   "epochs": 2,
-  "acc_first_look": 0.895,
-  "total_steps": 122000,
-  "sessions": 488,
-  "minutes": 6.1
+  "acc_first_look": 0.892,
+  "total_steps": 122250,
+  "sessions": 489,
+  "minutes": 6.0
  },
  "big_read": [
-  354206,
-  354206
+  354208,
+  354208
  ]
 }
