@@ -1,19 +1,19 @@
 {
- "at": "2026-12-03T16:48:18.101593+00:00",
- "minutes": 83.5,
- "visits": 2320,
- "photos": 3013,
+ "at": "2026-12-03T18:01:59.497187+00:00",
+ "minutes": 72.4,
+ "visits": 3015,
+ "photos": 3812,
  "plates": 0,
  "heads": {
   "scene": "88 groups, 50% right, 72% top-3 (line, bigger model)",
-  "pole": "88 groups, 40% right, 61% top-3 (line, bigger model)",
+  "pole": "88 groups, 41% right, 61% top-3 (line, bigger model)",
   "sign": "88 groups, 25% right, 41% top-3 (line, bigger model)",
-  "guardrail": "88 groups, 39% right, 55% top-3 (line, tuned layers)",
+  "guardrail": "88 groups, 39% right, 56% top-3 (line, tuned layers)",
   "lamp": "88 groups, 20% right, 32% top-3 (line, tuned layers)",
-  "bollard": "88 groups, 34% right, 51% top-3 (network)",
+  "bollard": "88 groups, 34% right, 50% top-3 (network)",
   "plate": "89 groups, 69% right, 80% top-3 (network)",
   "area": "527 groups, 26% right, 45% top-3 (network, bigger model)",
-  "det_pole": "2 groups, 96% right, 100% top-3 (line)",
+  "det_pole": "2 groups, 97% right, 100% top-3 (line)",
   "det_sign": "2 groups, 98% right, 100% top-3 (line)",
   "det_guardrail": "2 groups, 93% right, 100% top-3 (line)",
   "det_lamp": "2 groups, 99% right, 100% top-3 (line)",
@@ -21,31 +21,31 @@
   "whole spot": "50% from the views, 60% with everything (7866 unseen spots)"
  },
  "examples": {
-  "bollard": 52280,
+  "bollard": 52304,
   "det_bollard": 8000,
   "det_guardrail": 8000,
   "det_lamp": 8000,
   "det_pole": 8000,
   "det_sign": 8000,
-  "guardrail": 69572,
+  "guardrail": 69576,
   "lamp": 69659,
   "plate": 14096,
   "pole": 70400,
   "scene": 70400,
-  "sign": 69129
+  "sign": 69133
  },
- "with_pictures": 354316,
+ "with_pictures": 354324,
  "ft_session": {
   "n": 12000,
   "steps": 250,
   "epochs": 2,
   "acc_first_look": 0.895,
-  "total_steps": 141000,
-  "sessions": 564,
-  "minutes": 8.5
+  "total_steps": 141250,
+  "sessions": 565,
+  "minutes": 6.3
  },
  "big_read": [
-  354316,
-  354316
+  354324,
+  354324
  ]
 }
