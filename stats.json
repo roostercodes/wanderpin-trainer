@@ -1,8 +1,8 @@
 {
- "at": "2026-12-05T09:01:08.408259+00:00",
- "minutes": 95.8,
- "visits": 1813,
- "photos": 2371,
+ "at": "2026-12-05T09:57:23.237573+00:00",
+ "minutes": 55.0,
+ "visits": 0,
+ "photos": 0,
  "plates": 0,
  "heads": {
   "scene": "88 groups, 50% right, 72% top-3 (line, bigger model)",
@@ -10,9 +10,9 @@
   "sign": "88 groups, 25% right, 41% top-3 (line, tuned layers)",
   "guardrail": "88 groups, 39% right, 56% top-3 (line, tuned layers)",
   "lamp": "88 groups, 20% right, 32% top-3 (line, tuned layers)",
-  "bollard": "88 groups, 33% right, 50% top-3 (network)",
-  "plate": "89 groups, 70% right, 81% top-3 (network)",
-  "area": "527 groups, 26% right, 44% top-3 (network, bigger model)",
+  "bollard": "88 groups, 34% right, 50% top-3 (network)",
+  "plate": "89 groups, 69% right, 80% top-3 (network)",
+  "area": "527 groups, 27% right, 45% top-3 (network, bigger model)",
   "det_pole": "2 groups, 96% right, 100% top-3 (line)",
   "det_sign": "2 groups, 97% right, 100% top-3 (line)",
   "det_guardrail": "2 groups, 94% right, 100% top-3 (line)",
@@ -35,14 +35,61 @@
   "sign": 69149
  },
  "with_pictures": 354370,
+ "finetune": {
+  "gain": -0.0231,
+  "per": {
+   "bollard": [
+    0.338,
+    0.301
+   ],
+   "guardrail": [
+    0.298,
+    0.293
+   ],
+   "lamp": [
+    0.116,
+    0.102
+   ],
+   "plate": [
+    0.402,
+    0.3
+   ],
+   "pole": [
+    0.286,
+    0.271
+   ],
+   "scene": [
+    0.335,
+    0.326
+   ],
+   "sign": [
+    0.162,
+    0.16
+   ]
+  },
+  "n": 26657,
+  "sessions": 592,
+  "total_steps": 148000,
+  "published": false,
+  "minutes": 8.5,
+  "session": {
+   "n": 12000,
+   "steps": 250,
+   "epochs": 2,
+   "acc_first_look": 0.902,
+   "total_steps": 148000,
+   "sessions": 592,
+   "minutes": 5.4
+  }
+ },
  "ft_session": {
   "n": 12000,
   "steps": 250,
   "epochs": 2,
-  "acc_first_look": 0.903,
-  "total_steps": 147750,
-  "sessions": 591,
-  "minutes": 10.1
+  "acc_first_look": 0.902,
+  "total_steps": 148000,
+  "sessions": 592,
+  "minutes": 5.4
  },
  "big_read": [
   354370,
