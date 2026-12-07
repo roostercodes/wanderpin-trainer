@@ -1,27 +1,27 @@
 {
- "at": "2026-12-07T01:15:10.094964+00:00",
- "minutes": 93.4,
- "visits": 1869,
- "photos": 2370,
+ "at": "2026-12-07T02:39:34.949809+00:00",
+ "minutes": 83.1,
+ "visits": 2355,
+ "photos": 3079,
  "plates": 0,
  "heads": {
-  "scene": "88 groups, 50% right, 72% top-3 (line, bigger model)",
-  "pole": "88 groups, 40% right, 60% top-3 (line, bigger model)",
-  "sign": "88 groups, 25% right, 42% top-3 (line, bigger model)",
+  "scene": "88 groups, 50% right, 71% top-3 (line, bigger model)",
+  "pole": "88 groups, 41% right, 60% top-3 (line, bigger model)",
+  "sign": "88 groups, 25% right, 41% top-3 (line, bigger model)",
   "guardrail": "88 groups, 39% right, 55% top-3 (line, tuned layers)",
   "lamp": "88 groups, 20% right, 32% top-3 (line, tuned layers)",
   "bollard": "88 groups, 33% right, 50% top-3 (network)",
-  "plate": "89 groups, 70% right, 81% top-3 (network)",
-  "area": "527 groups, 26% right, 45% top-3 (network, bigger model)",
+  "plate": "89 groups, 69% right, 80% top-3 (network)",
+  "area": "527 groups, 26% right, 44% top-3 (network, bigger model)",
   "det_pole": "2 groups, 96% right, 100% top-3 (line)",
   "det_sign": "2 groups, 98% right, 100% top-3 (line)",
-  "det_guardrail": "2 groups, 91% right, 100% top-3 (line)",
-  "det_lamp": "2 groups, 99% right, 100% top-3 (line)",
+  "det_guardrail": "2 groups, 93% right, 100% top-3 (line)",
+  "det_lamp": "2 groups, 100% right, 100% top-3 (line)",
   "det_bollard": "2 groups, 98% right, 100% top-3 (line)",
-  "whole spot": "49% from the views, 59% with everything (8215 unseen spots)"
+  "whole spot": "50% from the views, 59% with everything (8220 unseen spots)"
  },
  "examples": {
-  "bollard": 53102,
+  "bollard": 53135,
   "det_bollard": 8000,
   "det_guardrail": 8000,
   "det_lamp": 8000,
@@ -40,9 +40,9 @@
   "steps": 250,
   "epochs": 2,
   "acc_first_look": 0.894,
-  "total_steps": 154750,
-  "sessions": 619,
-  "minutes": 10.1
+  "total_steps": 155000,
+  "sessions": 620,
+  "minutes": 8.8
  },
  "big_read": [
   354444,
