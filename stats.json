@@ -1,27 +1,27 @@
 {
- "at": "2026-12-07T11:56:32.424053+00:00",
- "minutes": 86.3,
- "visits": 1632,
- "photos": 1997,
+ "at": "2026-12-07T13:23:11.437033+00:00",
+ "minutes": 85.1,
+ "visits": 2120,
+ "photos": 2779,
  "plates": 0,
  "heads": {
   "scene": "88 groups, 50% right, 71% top-3 (line, bigger model)",
   "pole": "88 groups, 40% right, 60% top-3 (line, bigger model)",
-  "sign": "88 groups, 25% right, 42% top-3 (line, bigger model)",
+  "sign": "88 groups, 25% right, 41% top-3 (line, bigger model)",
   "guardrail": "88 groups, 39% right, 55% top-3 (line, tuned layers)",
-  "lamp": "88 groups, 20% right, 32% top-3 (line, tuned layers)",
+  "lamp": "88 groups, 21% right, 32% top-3 (line, tuned layers)",
   "bollard": "88 groups, 34% right, 51% top-3 (network)",
   "plate": "89 groups, 69% right, 80% top-3 (network)",
-  "area": "527 groups, 26% right, 45% top-3 (network, bigger model)",
+  "area": "527 groups, 26% right, 44% top-3 (network, bigger model)",
   "det_pole": "2 groups, 96% right, 100% top-3 (line)",
   "det_sign": "2 groups, 98% right, 100% top-3 (line)",
-  "det_guardrail": "2 groups, 92% right, 100% top-3 (line)",
+  "det_guardrail": "2 groups, 93% right, 100% top-3 (line)",
   "det_lamp": "2 groups, 99% right, 100% top-3 (line)",
   "det_bollard": "2 groups, 98% right, 100% top-3 (line)",
-  "whole spot": "49% from the views, 59% with everything (8243 unseen spots)"
+  "whole spot": "50% from the views, 59% with everything (8253 unseen spots)"
  },
  "examples": {
-  "bollard": 53228,
+  "bollard": 53245,
   "det_bollard": 8000,
   "det_guardrail": 8000,
   "det_lamp": 8000,
@@ -34,18 +34,18 @@
   "scene": 70400,
   "sign": 69179
  },
- "with_pictures": 354454,
+ "with_pictures": 354456,
  "ft_session": {
   "n": 12000,
   "steps": 250,
   "epochs": 2,
-  "acc_first_look": 0.894,
-  "total_steps": 156750,
-  "sessions": 627,
-  "minutes": 6.7
+  "acc_first_look": 0.897,
+  "total_steps": 157000,
+  "sessions": 628,
+  "minutes": 8.7
  },
  "big_read": [
-  354454,
-  354454
+  354456,
+  354456
  ]
 }
