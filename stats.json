@@ -1,27 +1,27 @@
 {
- "at": "2026-12-08T11:33:25.492320+00:00",
- "minutes": 60.6,
- "visits": 0,
- "photos": 0,
+ "at": "2026-12-08T13:04:06.594793+00:00",
+ "minutes": 89.1,
+ "visits": 1927,
+ "photos": 2408,
  "plates": 0,
  "heads": {
   "scene": "88 groups, 50% right, 71% top-3 (line, bigger model)",
   "pole": "88 groups, 41% right, 61% top-3 (line, bigger model)",
   "sign": "88 groups, 25% right, 41% top-3 (line, bigger model)",
   "guardrail": "88 groups, 39% right, 55% top-3 (line, tuned layers)",
-  "lamp": "88 groups, 21% right, 32% top-3 (line, tuned layers)",
-  "bollard": "88 groups, 34% right, 50% top-3 (network)",
+  "lamp": "88 groups, 20% right, 32% top-3 (line, tuned layers)",
+  "bollard": "88 groups, 33% right, 50% top-3 (network)",
   "plate": "89 groups, 69% right, 80% top-3 (network)",
-  "area": "527 groups, 26% right, 44% top-3 (network, bigger model)",
-  "det_pole": "2 groups, 97% right, 100% top-3 (line)",
+  "area": "527 groups, 27% right, 45% top-3 (network, bigger model)",
+  "det_pole": "2 groups, 96% right, 100% top-3 (line)",
   "det_sign": "2 groups, 98% right, 100% top-3 (line)",
   "det_guardrail": "2 groups, 93% right, 100% top-3 (line)",
   "det_lamp": "2 groups, 99% right, 100% top-3 (line)",
   "det_bollard": "2 groups, 98% right, 100% top-3 (line)",
-  "whole spot": "49% from the views, 58% with everything (8323 unseen spots)"
+  "whole spot": "49% from the views, 58% with everything (8328 unseen spots)"
  },
  "examples": {
-  "bollard": 53521,
+  "bollard": 53530,
   "det_bollard": 8000,
   "det_guardrail": 8000,
   "det_lamp": 8000,
@@ -34,65 +34,18 @@
   "scene": 70400,
   "sign": 69197
  },
- "with_pictures": 354502,
- "finetune": {
-  "gain": -0.022,
-  "per": {
-   "bollard": [
-    0.267,
-    0.288
-   ],
-   "guardrail": [
-    0.272,
-    0.251
-   ],
-   "lamp": [
-    0.134,
-    0.128
-   ],
-   "plate": [
-    0.402,
-    0.302
-   ],
-   "pole": [
-    0.267,
-    0.253
-   ],
-   "scene": [
-    0.313,
-    0.304
-   ],
-   "sign": [
-    0.156,
-    0.147
-   ]
-  },
-  "n": 26666,
-  "sessions": 644,
-  "total_steps": 161000,
-  "published": false,
-  "minutes": 10.5,
-  "session": {
-   "n": 12000,
-   "steps": 250,
-   "epochs": 2,
-   "acc_first_look": 0.903,
-   "total_steps": 161000,
-   "sessions": 644,
-   "minutes": 6.6
-  }
- },
+ "with_pictures": 354508,
  "ft_session": {
   "n": 12000,
   "steps": 250,
   "epochs": 2,
-  "acc_first_look": 0.903,
-  "total_steps": 161000,
-  "sessions": 644,
-  "minutes": 6.6
+  "acc_first_look": 0.908,
+  "total_steps": 161250,
+  "sessions": 645,
+  "minutes": 7.1
  },
  "big_read": [
-  354502,
-  354502
+  354508,
+  354508
  ]
 }
