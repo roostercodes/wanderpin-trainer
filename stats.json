@@ -1,8 +1,8 @@
 {
- "at": "2026-12-08T10:31:24.657726+00:00",
- "minutes": 71.6,
- "visits": 2842,
- "photos": 3584,
+ "at": "2026-12-08T11:33:25.492320+00:00",
+ "minutes": 60.6,
+ "visits": 0,
+ "photos": 0,
  "plates": 0,
  "heads": {
   "scene": "88 groups, 50% right, 71% top-3 (line, bigger model)",
@@ -35,14 +35,61 @@
   "sign": 69197
  },
  "with_pictures": 354502,
+ "finetune": {
+  "gain": -0.022,
+  "per": {
+   "bollard": [
+    0.267,
+    0.288
+   ],
+   "guardrail": [
+    0.272,
+    0.251
+   ],
+   "lamp": [
+    0.134,
+    0.128
+   ],
+   "plate": [
+    0.402,
+    0.302
+   ],
+   "pole": [
+    0.267,
+    0.253
+   ],
+   "scene": [
+    0.313,
+    0.304
+   ],
+   "sign": [
+    0.156,
+    0.147
+   ]
+  },
+  "n": 26666,
+  "sessions": 644,
+  "total_steps": 161000,
+  "published": false,
+  "minutes": 10.5,
+  "session": {
+   "n": 12000,
+   "steps": 250,
+   "epochs": 2,
+   "acc_first_look": 0.903,
+   "total_steps": 161000,
+   "sessions": 644,
+   "minutes": 6.6
+  }
+ },
  "ft_session": {
   "n": 12000,
   "steps": 250,
   "epochs": 2,
-  "acc_first_look": 0.897,
-  "total_steps": 160750,
-  "sessions": 643,
-  "minutes": 6.2
+  "acc_first_look": 0.903,
+  "total_steps": 161000,
+  "sessions": 644,
+  "minutes": 6.6
  },
  "big_read": [
   354502,
