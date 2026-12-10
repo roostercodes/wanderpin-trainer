@@ -1,8 +1,8 @@
 {
- "at": "2026-12-10T12:55:34.281914+00:00",
- "minutes": 93.5,
- "visits": 1664,
- "photos": 2037,
+ "at": "2026-12-10T14:00:42.086379+00:00",
+ "minutes": 63.9,
+ "visits": 0,
+ "photos": 0,
  "plates": 0,
  "heads": {
   "scene": "88 groups, 50% right, 72% top-3 (line, bigger model)",
@@ -10,9 +10,9 @@
   "sign": "88 groups, 26% right, 41% top-3 (line, bigger model)",
   "guardrail": "88 groups, 39% right, 55% top-3 (line, tuned layers)",
   "lamp": "88 groups, 20% right, 32% top-3 (line, tuned layers)",
-  "bollard": "88 groups, 34% right, 50% top-3 (network)",
-  "plate": "89 groups, 70% right, 81% top-3 (network)",
-  "area": "527 groups, 26% right, 44% top-3 (network, bigger model)",
+  "bollard": "88 groups, 33% right, 50% top-3 (line, tuned layers)",
+  "plate": "89 groups, 69% right, 80% top-3 (network)",
+  "area": "527 groups, 26% right, 45% top-3 (network, bigger model)",
   "det_pole": "2 groups, 95% right, 100% top-3 (line)",
   "det_sign": "2 groups, 97% right, 100% top-3 (line)",
   "det_guardrail": "2 groups, 92% right, 100% top-3 (line)",
@@ -35,14 +35,61 @@
   "sign": 69229
  },
  "with_pictures": 354563,
+ "finetune": {
+  "gain": -0.0357,
+  "per": {
+   "bollard": [
+    0.318,
+    0.232
+   ],
+   "guardrail": [
+    0.291,
+    0.263
+   ],
+   "lamp": [
+    0.13,
+    0.112
+   ],
+   "plate": [
+    0.413,
+    0.293
+   ],
+   "pole": [
+    0.263,
+    0.25
+   ],
+   "scene": [
+    0.344,
+    0.335
+   ],
+   "sign": [
+    0.179,
+    0.158
+   ]
+  },
+  "n": 26666,
+  "sessions": 680,
+  "total_steps": 170000,
+  "published": false,
+  "minutes": 10.8,
+  "session": {
+   "n": 12000,
+   "steps": 250,
+   "epochs": 2,
+   "acc_first_look": 0.903,
+   "total_steps": 170000,
+   "sessions": 680,
+   "minutes": 7.0
+  }
+ },
  "ft_session": {
   "n": 12000,
   "steps": 250,
   "epochs": 2,
-  "acc_first_look": 0.901,
-  "total_steps": 169750,
-  "sessions": 679,
-  "minutes": 10.3
+  "acc_first_look": 0.903,
+  "total_steps": 170000,
+  "sessions": 680,
+  "minutes": 7.0
  },
  "big_read": [
   354563,
