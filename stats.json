@@ -1,16 +1,16 @@
 {
- "at": "2026-12-10T15:28:55.520240+00:00",
- "minutes": 84.5,
- "visits": 2231,
- "photos": 2913,
+ "at": "2026-12-10T16:42:51.666868+00:00",
+ "minutes": 72.7,
+ "visits": 2652,
+ "photos": 3420,
  "plates": 0,
  "heads": {
-  "scene": "88 groups, 50% right, 72% top-3 (line, bigger model)",
-  "pole": "88 groups, 41% right, 61% top-3 (line, bigger model)",
-  "sign": "88 groups, 25% right, 41% top-3 (line, tuned layers)",
+  "scene": "88 groups, 50% right, 71% top-3 (line, bigger model)",
+  "pole": "88 groups, 40% right, 61% top-3 (line, bigger model)",
+  "sign": "88 groups, 25% right, 41% top-3 (line, bigger model)",
   "guardrail": "88 groups, 39% right, 55% top-3 (line, tuned layers)",
   "lamp": "88 groups, 20% right, 32% top-3 (line, tuned layers)",
-  "bollard": "88 groups, 34% right, 50% top-3 (network)",
+  "bollard": "88 groups, 33% right, 50% top-3 (line, tuned layers)",
   "plate": "89 groups, 69% right, 80% top-3 (network)",
   "area": "527 groups, 26% right, 45% top-3 (network, bigger model)",
   "det_pole": "2 groups, 96% right, 100% top-3 (line)",
@@ -18,10 +18,10 @@
   "det_guardrail": "2 groups, 92% right, 100% top-3 (line)",
   "det_lamp": "2 groups, 100% right, 100% top-3 (line)",
   "det_bollard": "2 groups, 98% right, 100% top-3 (line)",
-  "whole spot": "50% from the views, 58% with everything (8489 unseen spots)"
+  "whole spot": "49% from the views, 58% with everything (8488 unseen spots)"
  },
  "examples": {
-  "bollard": 54055,
+  "bollard": 54081,
   "det_bollard": 8000,
   "det_guardrail": 8000,
   "det_lamp": 8000,
@@ -32,20 +32,20 @@
   "plate": 14096,
   "pole": 70400,
   "scene": 70400,
-  "sign": 69229
+  "sign": 69231
  },
- "with_pictures": 354565,
+ "with_pictures": 354567,
  "ft_session": {
   "n": 12000,
   "steps": 250,
   "epochs": 2,
-  "acc_first_look": 0.902,
-  "total_steps": 170250,
-  "sessions": 681,
-  "minutes": 8.8
+  "acc_first_look": 0.901,
+  "total_steps": 170500,
+  "sessions": 682,
+  "minutes": 6.5
  },
  "big_read": [
-  354565,
-  354565
+  354567,
+  354567
  ]
 }
