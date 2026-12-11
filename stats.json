@@ -1,27 +1,27 @@
 {
- "at": "2026-12-11T00:03:30.028005+00:00",
- "minutes": 94.6,
- "visits": 1919,
- "photos": 2557,
+ "at": "2026-12-11T01:15:07.090490+00:00",
+ "minutes": 70.4,
+ "visits": 2781,
+ "photos": 3890,
  "plates": 0,
  "heads": {
   "scene": "88 groups, 50% right, 71% top-3 (line, bigger model)",
-  "pole": "88 groups, 41% right, 61% top-3 (line, bigger model)",
-  "sign": "88 groups, 25% right, 41% top-3 (line, bigger model)",
+  "pole": "88 groups, 41% right, 60% top-3 (line, bigger model)",
+  "sign": "88 groups, 25% right, 42% top-3 (line, bigger model)",
   "guardrail": "88 groups, 39% right, 55% top-3 (line, tuned layers)",
   "lamp": "88 groups, 20% right, 32% top-3 (line, tuned layers)",
-  "bollard": "88 groups, 34% right, 50% top-3 (network)",
-  "plate": "89 groups, 70% right, 81% top-3 (network)",
-  "area": "526 groups, 27% right, 45% top-3 (network, bigger model)",
-  "det_pole": "2 groups, 98% right, 100% top-3 (line)",
+  "bollard": "88 groups, 33% right, 50% top-3 (network)",
+  "plate": "89 groups, 69% right, 80% top-3 (network)",
+  "area": "526 groups, 26% right, 44% top-3 (network, bigger model)",
+  "det_pole": "2 groups, 96% right, 100% top-3 (line)",
   "det_sign": "2 groups, 98% right, 100% top-3 (line)",
   "det_guardrail": "2 groups, 93% right, 100% top-3 (line)",
   "det_lamp": "2 groups, 99% right, 100% top-3 (line)",
-  "det_bollard": "2 groups, 99% right, 100% top-3 (line)",
-  "whole spot": "50% from the views, 58% with everything (8504 unseen spots)"
+  "det_bollard": "2 groups, 98% right, 100% top-3 (line)",
+  "whole spot": "49% from the views, 59% with everything (8512 unseen spots)"
  },
  "examples": {
-  "bollard": 54139,
+  "bollard": 54156,
   "det_bollard": 8000,
   "det_guardrail": 8000,
   "det_lamp": 8000,
@@ -34,18 +34,18 @@
   "scene": 70400,
   "sign": 69233
  },
- "with_pictures": 354569,
+ "with_pictures": 354573,
  "ft_session": {
   "n": 12000,
   "steps": 250,
   "epochs": 2,
-  "acc_first_look": 0.902,
-  "total_steps": 171750,
-  "sessions": 687,
-  "minutes": 10.1
+  "acc_first_look": 0.897,
+  "total_steps": 172000,
+  "sessions": 688,
+  "minutes": 6.2
  },
  "big_read": [
-  354569,
-  354569
+  354573,
+  354573
  ]
 }
