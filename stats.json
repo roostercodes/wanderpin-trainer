@@ -1,27 +1,27 @@
 {
- "at": "2026-12-18T02:06:30.070220+00:00",
- "minutes": 91.7,
- "visits": 1811,
- "photos": 2475,
+ "at": "2026-12-18T03:32:20.568926+00:00",
+ "minutes": 84.6,
+ "visits": 1786,
+ "photos": 2260,
  "plates": 0,
  "heads": {
-  "scene": "88 groups, 50% right, 71% top-3 (line, bigger model)",
+  "scene": "88 groups, 50% right, 72% top-3 (line, bigger model)",
   "pole": "88 groups, 40% right, 61% top-3 (line, bigger model)",
   "sign": "88 groups, 25% right, 41% top-3 (line, bigger model)",
   "guardrail": "88 groups, 39% right, 55% top-3 (line, tuned layers)",
   "lamp": "88 groups, 21% right, 32% top-3 (line, tuned layers)",
   "bollard": "88 groups, 33% right, 50% top-3 (line, tuned layers)",
-  "plate": "89 groups, 70% right, 81% top-3 (network)",
+  "plate": "89 groups, 69% right, 80% top-3 (network)",
   "area": "527 groups, 26% right, 44% top-3 (network, bigger model)",
-  "det_pole": "2 groups, 97% right, 100% top-3 (line)",
+  "det_pole": "2 groups, 96% right, 100% top-3 (line)",
   "det_sign": "2 groups, 98% right, 100% top-3 (line)",
-  "det_guardrail": "2 groups, 93% right, 100% top-3 (line)",
+  "det_guardrail": "2 groups, 94% right, 100% top-3 (line)",
   "det_lamp": "2 groups, 99% right, 100% top-3 (line)",
   "det_bollard": "2 groups, 99% right, 100% top-3 (line)",
-  "whole spot": "49% from the views, 58% with everything (9080 unseen spots)"
+  "whole spot": "49% from the views, 58% with everything (9087 unseen spots)"
  },
  "examples": {
-  "bollard": 55692,
+  "bollard": 55704,
   "det_bollard": 8000,
   "det_guardrail": 8000,
   "det_lamp": 8000,
@@ -34,18 +34,18 @@
   "scene": 70400,
   "sign": 69345
  },
- "with_pictures": 354831,
+ "with_pictures": 354833,
  "ft_session": {
   "n": 12000,
   "steps": 250,
   "epochs": 2,
-  "acc_first_look": 0.903,
-  "total_steps": 200750,
-  "sessions": 803,
-  "minutes": 10.1
+  "acc_first_look": 0.901,
+  "total_steps": 201000,
+  "sessions": 804,
+  "minutes": 6.1
  },
  "big_read": [
-  354831,
-  354831
+  354833,
+  354833
  ]
 }
