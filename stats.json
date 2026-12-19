@@ -1,51 +1,51 @@
 {
- "at": "2026-12-19T08:29:53.798071+00:00",
- "minutes": 92.1,
- "visits": 2122,
- "photos": 2623,
+ "at": "2026-12-19T10:06:21.138094+00:00",
+ "minutes": 95.2,
+ "visits": 1642,
+ "photos": 2134,
  "plates": 0,
  "heads": {
-  "scene": "88 groups, 50% right, 71% top-3 (line, bigger model)",
-  "pole": "88 groups, 41% right, 61% top-3 (line, bigger model)",
-  "sign": "88 groups, 25% right, 41% top-3 (line, bigger model)",
-  "guardrail": "88 groups, 39% right, 55% top-3 (line, tuned layers)",
+  "scene": "88 groups, 50% right, 72% top-3 (line, bigger model)",
+  "pole": "88 groups, 40% right, 61% top-3 (line, bigger model)",
+  "sign": "88 groups, 25% right, 40% top-3 (line, tuned layers)",
+  "guardrail": "88 groups, 40% right, 55% top-3 (line, tuned layers)",
   "lamp": "88 groups, 20% right, 32% top-3 (line, tuned layers)",
-  "bollard": "88 groups, 33% right, 50% top-3 (network)",
+  "bollard": "88 groups, 34% right, 50% top-3 (line, tuned layers)",
   "plate": "89 groups, 70% right, 81% top-3 (network)",
-  "area": "527 groups, 26% right, 44% top-3 (network, bigger model)",
+  "area": "527 groups, 27% right, 45% top-3 (network, bigger model)",
   "det_pole": "2 groups, 97% right, 100% top-3 (line)",
   "det_sign": "2 groups, 98% right, 100% top-3 (line)",
-  "det_guardrail": "2 groups, 94% right, 100% top-3 (line)",
+  "det_guardrail": "2 groups, 93% right, 100% top-3 (line)",
   "det_lamp": "2 groups, 99% right, 100% top-3 (line)",
-  "det_bollard": "2 groups, 99% right, 100% top-3 (line)",
-  "whole spot": "50% from the views, 58% with everything (9160 unseen spots)"
+  "det_bollard": "2 groups, 98% right, 100% top-3 (line)",
+  "whole spot": "49% from the views, 57% with everything (9158 unseen spots)"
  },
  "examples": {
-  "bollard": 55959,
+  "bollard": 55969,
   "det_bollard": 8000,
   "det_guardrail": 8000,
   "det_lamp": 8000,
   "det_pole": 8000,
   "det_sign": 8000,
-  "guardrail": 69694,
+  "guardrail": 69696,
   "lamp": 69669,
   "plate": 14096,
   "pole": 70400,
   "scene": 70400,
   "sign": 69355
  },
- "with_pictures": 354883,
+ "with_pictures": 354885,
  "ft_session": {
   "n": 12000,
   "steps": 250,
   "epochs": 2,
-  "acc_first_look": 0.902,
-  "total_steps": 206000,
-  "sessions": 824,
-  "minutes": 10.1
+  "acc_first_look": 0.907,
+  "total_steps": 206250,
+  "sessions": 825,
+  "minutes": 10.4
  },
  "big_read": [
-  354883,
-  354883
+  354885,
+  354885
  ]
 }
