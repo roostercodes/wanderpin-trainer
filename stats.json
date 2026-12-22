@@ -1,27 +1,27 @@
 {
- "at": "2026-12-22T03:21:11.045763+00:00",
- "minutes": 78.8,
- "visits": 2450,
- "photos": 3067,
+ "at": "2026-12-22T04:55:48.007756+00:00",
+ "minutes": 93.1,
+ "visits": 1891,
+ "photos": 2571,
  "plates": 0,
  "heads": {
   "scene": "88 groups, 50% right, 71% top-3 (line, bigger model)",
   "pole": "88 groups, 41% right, 61% top-3 (line, bigger model)",
-  "sign": "88 groups, 25% right, 41% top-3 (line, tuned layers)",
+  "sign": "88 groups, 25% right, 40% top-3 (line, tuned layers)",
   "guardrail": "88 groups, 39% right, 55% top-3 (line, tuned layers)",
   "lamp": "88 groups, 20% right, 32% top-3 (line, tuned layers)",
-  "bollard": "88 groups, 34% right, 51% top-3 (network, tuned layers)",
+  "bollard": "88 groups, 33% right, 50% top-3 (line, tuned layers)",
   "plate": "89 groups, 71% right, 80% top-3 (network)",
-  "area": "527 groups, 27% right, 45% top-3 (network, bigger model)",
-  "det_pole": "2 groups, 96% right, 100% top-3 (line)",
+  "area": "527 groups, 26% right, 44% top-3 (network, bigger model)",
+  "det_pole": "2 groups, 97% right, 100% top-3 (line)",
   "det_sign": "2 groups, 98% right, 100% top-3 (line)",
   "det_guardrail": "2 groups, 92% right, 100% top-3 (line)",
   "det_lamp": "2 groups, 99% right, 100% top-3 (line)",
   "det_bollard": "2 groups, 98% right, 100% top-3 (line)",
-  "whole spot": "49% from the views, 57% with everything (9369 unseen spots)"
+  "whole spot": "49% from the views, 57% with everything (9375 unseen spots)"
  },
  "examples": {
-  "bollard": 56526,
+  "bollard": 56543,
   "det_bollard": 8000,
   "det_guardrail": 8000,
   "det_lamp": 8000,
@@ -32,20 +32,20 @@
   "plate": 14100,
   "pole": 70400,
   "scene": 70400,
-  "sign": 69393
+  "sign": 69395
  },
- "with_pictures": 354967,
+ "with_pictures": 354969,
  "ft_session": {
   "n": 12000,
   "steps": 250,
   "epochs": 2,
-  "acc_first_look": 0.904,
-  "total_steps": 217750,
-  "sessions": 871,
-  "minutes": 5.5
+  "acc_first_look": 0.903,
+  "total_steps": 218000,
+  "sessions": 872,
+  "minutes": 10.2
  },
  "big_read": [
-  354967,
-  354967
+  354969,
+  354969
  ]
 }
