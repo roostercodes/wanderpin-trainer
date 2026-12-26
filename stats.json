@@ -1,8 +1,8 @@
 {
- "at": "2026-12-26T22:18:35.452192+00:00",
- "minutes": 79.8,
- "visits": 2077,
- "photos": 2581,
+ "at": "2026-12-26T23:55:40.113810+00:00",
+ "minutes": 95.9,
+ "visits": 1829,
+ "photos": 2270,
  "plates": 0,
  "heads": {
   "scene": "88 groups, 50% right, 71% top-3 (line, bigger model)",
@@ -15,13 +15,13 @@
   "area": "526 groups, 26% right, 44% top-3 (network, bigger model)",
   "det_pole": "2 groups, 97% right, 100% top-3 (line)",
   "det_sign": "2 groups, 98% right, 100% top-3 (line)",
-  "det_guardrail": "2 groups, 94% right, 100% top-3 (line)",
+  "det_guardrail": "2 groups, 91% right, 100% top-3 (line)",
   "det_lamp": "2 groups, 99% right, 100% top-3 (line)",
-  "det_bollard": "2 groups, 99% right, 100% top-3 (line)",
-  "whole spot": "48% from the views, 57% with everything (9719 unseen spots)"
+  "det_bollard": "2 groups, 98% right, 100% top-3 (line)",
+  "whole spot": "48% from the views, 57% with everything (9722 unseen spots)"
  },
  "examples": {
-  "bollard": 57513,
+  "bollard": 57520,
   "det_bollard": 8000,
   "det_guardrail": 8000,
   "det_lamp": 8000,
@@ -39,10 +39,10 @@
   "n": 12000,
   "steps": 250,
   "epochs": 2,
-  "acc_first_look": 0.901,
-  "total_steps": 238000,
-  "sessions": 952,
-  "minutes": 5.6
+  "acc_first_look": 0.904,
+  "total_steps": 238250,
+  "sessions": 953,
+  "minutes": 10.1
  },
  "big_read": [
   355132,
