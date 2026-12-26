@@ -1,27 +1,27 @@
 {
- "at": "2026-12-26T04:00:51.263364+00:00",
- "minutes": 82.5,
- "visits": 2369,
- "photos": 3111,
+ "at": "2026-12-26T05:35:56.263255+00:00",
+ "minutes": 93.9,
+ "visits": 1722,
+ "photos": 2278,
  "plates": 0,
  "heads": {
-  "scene": "88 groups, 49% right, 71% top-3 (line, bigger model)",
+  "scene": "88 groups, 50% right, 71% top-3 (line, bigger model)",
   "pole": "88 groups, 41% right, 61% top-3 (line, bigger model)",
   "sign": "88 groups, 25% right, 41% top-3 (line, bigger model)",
   "guardrail": "88 groups, 39% right, 55% top-3 (line, tuned layers)",
   "lamp": "88 groups, 20% right, 32% top-3 (line, tuned layers)",
   "bollard": "88 groups, 34% right, 50% top-3 (line, tuned layers)",
   "plate": "89 groups, 71% right, 80% top-3 (network)",
-  "area": "526 groups, 26% right, 45% top-3 (network, bigger model)",
-  "det_pole": "2 groups, 96% right, 100% top-3 (line)",
+  "area": "526 groups, 26% right, 44% top-3 (network, bigger model)",
+  "det_pole": "2 groups, 95% right, 100% top-3 (line)",
   "det_sign": "2 groups, 98% right, 100% top-3 (line)",
   "det_guardrail": "2 groups, 94% right, 100% top-3 (line)",
   "det_lamp": "2 groups, 99% right, 100% top-3 (line)",
-  "det_bollard": "2 groups, 98% right, 100% top-3 (line)",
-  "whole spot": "48% from the views, 56% with everything (9654 unseen spots)"
+  "det_bollard": "2 groups, 99% right, 100% top-3 (line)",
+  "whole spot": "48% from the views, 57% with everything (9655 unseen spots)"
  },
  "examples": {
-  "bollard": 57349,
+  "bollard": 57360,
   "det_bollard": 8000,
   "det_guardrail": 8000,
   "det_lamp": 8000,
@@ -32,20 +32,20 @@
   "plate": 14100,
   "pole": 70400,
   "scene": 70400,
-  "sign": 69465
+  "sign": 69467
  },
- "with_pictures": 355111,
+ "with_pictures": 355113,
  "ft_session": {
   "n": 12000,
   "steps": 250,
   "epochs": 2,
-  "acc_first_look": 0.906,
-  "total_steps": 234750,
-  "sessions": 939,
-  "minutes": 8.5
+  "acc_first_look": 0.907,
+  "total_steps": 235000,
+  "sessions": 940,
+  "minutes": 10.2
  },
  "big_read": [
-  355111,
-  355111
+  355113,
+  355113
  ]
 }
