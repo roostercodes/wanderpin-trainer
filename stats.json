@@ -1,27 +1,27 @@
 {
- "at": "2026-12-27T13:08:33.931277+00:00",
- "minutes": 83.8,
- "visits": 2629,
- "photos": 3273,
+ "at": "2026-12-27T14:18:35.031956+00:00",
+ "minutes": 68.8,
+ "visits": 3372,
+ "photos": 4433,
  "plates": 0,
  "heads": {
   "scene": "88 groups, 50% right, 71% top-3 (line, bigger model)",
   "pole": "88 groups, 41% right, 61% top-3 (line, bigger model)",
   "sign": "88 groups, 25% right, 41% top-3 (line, bigger model)",
-  "guardrail": "88 groups, 39% right, 56% top-3 (line, tuned layers)",
+  "guardrail": "88 groups, 40% right, 55% top-3 (line, tuned layers)",
   "lamp": "88 groups, 20% right, 32% top-3 (line, tuned layers)",
-  "bollard": "88 groups, 33% right, 50% top-3 (line, tuned layers)",
+  "bollard": "88 groups, 34% right, 50% top-3 (line, tuned layers)",
   "plate": "89 groups, 71% right, 80% top-3 (network)",
-  "area": "526 groups, 26% right, 44% top-3 (network, bigger model)",
-  "det_pole": "2 groups, 97% right, 100% top-3 (line)",
+  "area": "526 groups, 27% right, 45% top-3 (network, bigger model)",
+  "det_pole": "2 groups, 96% right, 100% top-3 (line)",
   "det_sign": "2 groups, 98% right, 100% top-3 (line)",
   "det_guardrail": "2 groups, 94% right, 100% top-3 (line)",
   "det_lamp": "2 groups, 99% right, 100% top-3 (line)",
   "det_bollard": "2 groups, 98% right, 100% top-3 (line)",
-  "whole spot": "48% from the views, 57% with everything (9735 unseen spots)"
+  "whole spot": "48% from the views, 56% with everything (9732 unseen spots)"
  },
  "examples": {
-  "bollard": 57646,
+  "bollard": 57658,
   "det_bollard": 8000,
   "det_guardrail": 8000,
   "det_lamp": 8000,
@@ -34,18 +34,18 @@
   "scene": 70400,
   "sign": 69473
  },
- "with_pictures": 355136,
+ "with_pictures": 355138,
  "ft_session": {
   "n": 12000,
   "steps": 250,
   "epochs": 2,
-  "acc_first_look": 0.9,
-  "total_steps": 240750,
-  "sessions": 963,
-  "minutes": 8.7
+  "acc_first_look": 0.905,
+  "total_steps": 241000,
+  "sessions": 964,
+  "minutes": 5.7
  },
  "big_read": [
-  355136,
-  355136
+  355138,
+  355138
  ]
 }
