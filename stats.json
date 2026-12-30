@@ -1,27 +1,27 @@
 {
- "at": "2026-12-30T15:08:05.130830+00:00",
- "minutes": 93.5,
- "visits": 1914,
- "photos": 2421,
+ "at": "2026-12-30T16:42:49.573822+00:00",
+ "minutes": 93.3,
+ "visits": 1752,
+ "photos": 2289,
  "plates": 0,
  "heads": {
   "scene": "88 groups, 50% right, 71% top-3 (line, bigger model)",
   "pole": "88 groups, 41% right, 61% top-3 (line, bigger model)",
-  "sign": "88 groups, 25% right, 41% top-3 (line, bigger model)",
+  "sign": "88 groups, 25% right, 42% top-3 (line, bigger model)",
   "guardrail": "88 groups, 39% right, 55% top-3 (line, tuned layers)",
   "lamp": "88 groups, 20% right, 32% top-3 (line, tuned layers)",
-  "bollard": "88 groups, 33% right, 51% top-3 (line, tuned layers)",
+  "bollard": "88 groups, 34% right, 51% top-3 (network)",
   "plate": "89 groups, 71% right, 80% top-3 (network)",
-  "area": "525 groups, 26% right, 44% top-3 (network, bigger model)",
-  "det_pole": "2 groups, 97% right, 100% top-3 (line)",
+  "area": "525 groups, 26% right, 45% top-3 (network, bigger model)",
+  "det_pole": "2 groups, 96% right, 100% top-3 (line)",
   "det_sign": "2 groups, 98% right, 100% top-3 (line)",
   "det_guardrail": "2 groups, 94% right, 100% top-3 (line)",
   "det_lamp": "2 groups, 100% right, 100% top-3 (line)",
   "det_bollard": "2 groups, 98% right, 100% top-3 (line)",
-  "whole spot": "48% from the views, 56% with everything (9912 unseen spots)"
+  "whole spot": "48% from the views, 57% with everything (9916 unseen spots)"
  },
  "examples": {
-  "bollard": 58253,
+  "bollard": 58256,
   "det_bollard": 8000,
   "det_guardrail": 8000,
   "det_lamp": 8000,
@@ -32,20 +32,20 @@
   "plate": 14100,
   "pole": 70400,
   "scene": 70400,
-  "sign": 69511
+  "sign": 69513
  },
- "with_pictures": 355237,
+ "with_pictures": 355239,
  "ft_session": {
   "n": 12000,
   "steps": 250,
   "epochs": 2,
   "acc_first_look": 0.903,
-  "total_steps": 254000,
-  "sessions": 1016,
-  "minutes": 10.0
+  "total_steps": 254250,
+  "sessions": 1017,
+  "minutes": 10.1
  },
  "big_read": [
-  355237,
-  355237
+  355239,
+  355239
  ]
 }
